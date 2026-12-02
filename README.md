@@ -1,4 +1,4 @@
-# MGC Developments — AI Developer & Engineer Assessment
+# RAG For REAL ESTATE Developers:
 
 A small, explainable implementation of all four assessment parts. The assessment brief explicitly prioritizes **running code, grounded answers, conflict handling, sensible SQL, honest ML decisions, and a working minimal web page** over styling or deployment.
 
