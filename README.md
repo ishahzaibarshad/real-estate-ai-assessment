@@ -1,11 +1,11 @@
-# RAG For REAL ESTATE Developers:
+# Real Estate Sales Intelligence: RAG, SQL and Lead Scoring
 
-A small, explainable implementation of all four assessment parts. The assessment brief explicitly prioritizes **running code, grounded answers, conflict handling, sensible SQL, honest ML decisions, and a working minimal web page** over styling or deployment.
+A small, explainable project in four parts: grounded document Q&A, CRM data analysis in SQL, a lead scoring model and a Flask page. The brief prioritized **running code, grounded answers, conflict handling, sensible SQL, honest ML decisions, and a working minimal web page** over styling or deployment.
 
 ## Project structure
 
 ```text
-mgc-ai-assessment/
+real-estate-ai-assessment/
 ├── data/
 │   ├── 01_brochure.md
 │   ├── 02_price_list_payment_plan.md
@@ -98,7 +98,7 @@ The page supports both:
 This uses a lightweight local TF-IDF retriever because it is fast, deterministic, explainable, and requires no paid API or API key.
 
 The important behaviour is not just retrieval:
-1. **Grounding:** answers come from the supplied MGC documents.
+1. **Grounding:** answers come from the supplied project documents.
 2. **Stacked calculation:** the floor, corner, and Margalla premiums are cumulative.
 3. **Conflict:** transfer fee is deliberately reported as a conflict rather than silently selecting one document.
 4. **Missing information:** rental yield is not invented; the FAQ says to refer the customer to the marketing manager.
